@@ -1,3 +1,5 @@
+<img width="678" height="418" alt="image" src="https://github.com/user-attachments/assets/40088ebf-ffdd-4082-9186-5f55e1fa2af1" />
+
 # User-Agent Tester
 
 Ein kleines Python-Tool, das überprüft, wie eine Website auf verschiedene
